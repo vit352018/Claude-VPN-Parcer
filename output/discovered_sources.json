@@ -168,6 +168,13 @@
     "configs_found": 1639
   },
   {
+    "name": "freenodess/freenodess (auto)",
+    "url": "https://raw.githubusercontent.com/freenodess/freenodess/main/nodes/v2ray-base64.txt",
+    "type": "raw",
+    "stars": 24,
+    "configs_found": 1580
+  },
+  {
     "name": "F0rc3Run/F0rc3Run (auto)",
     "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/vless.txt",
     "type": "raw",
@@ -198,13 +205,6 @@
   {
     "name": "nukcrow/black-crow (auto)",
     "url": "https://raw.githubusercontent.com/nukcrow/black-crow/main/sub/general/sub1.txt",
-    "type": "raw",
-    "stars": 8,
-    "configs_found": 1000
-  },
-  {
-    "name": "nukcrow/black-crow (auto)",
-    "url": "https://raw.githubusercontent.com/nukcrow/black-crow/main/sub/general/sub2.txt",
     "type": "raw",
     "stars": 8,
     "configs_found": 1000
