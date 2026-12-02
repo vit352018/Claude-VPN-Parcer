@@ -1,51 +1,51 @@
 {
-  "updated_utc": "2026-12-02T01:01:58.224614+00:00",
-  "updated_msk": "2026-12-02T04:01:58.025673+03:00",
-  "total_working": 2682,
-  "tls_confirmed": 1904,
+  "updated_utc": "2026-12-02T02:01:54.648202+00:00",
+  "updated_msk": "2026-12-02T05:01:54.412656+03:00",
+  "total_working": 2665,
+  "tls_confirmed": 1872,
   "by_protocol": {
-    "vless": 1727,
+    "vless": 1710,
     "vmess": 888,
     "trojan": 12,
     "hysteria": 29,
     "ss": 26,
     "other": 0,
-    "ru_bypass": 922,
+    "ru_bypass": 879,
     "mob_wl": 215,
     "wifi_bl": 1108,
-    "mob_wl_2": 862,
+    "mob_wl_2": 855,
     "mixed": 1319,
     "mixed2": 500,
-    "nl": 32
+    "nl": 33
   },
   "latency": {
-    "min_ms": 5,
-    "avg_ms": 244,
-    "max_ms": 3909,
-    "p50_ms": 163,
-    "p90_ms": 393
+    "min_ms": 1,
+    "avg_ms": 214,
+    "max_ms": 3780,
+    "p50_ms": 150,
+    "p90_ms": 386
   },
   "top_countries": {
     "Unknown": 867,
-    "United States": 402,
-    "Canada": 360,
-    "Russia": 351,
-    "Türkiye": 64,
-    "Turkey": 53,
+    "United States": 399,
+    "Canada": 395,
+    "Russia": 342,
+    "Turkey": 52,
     "Germany": 50,
     "Poland": 50,
     "Singapore": 48,
     "France": 47,
     "Belarus": 45,
     "India": 44,
-    "The Netherlands": 32,
-    "Switzerland": 30,
-    "United Kingdom": 26
+    "The Netherlands": 33,
+    "Switzerland": 29,
+    "United Kingdom": 26,
+    "Taiwan": 26
   },
   "files": {
-    "VLESS_WORKING.txt": 2682,
-    "RU_BYPASS.txt": 922,
-    "VLESS_ONLY.txt": 1727,
+    "VLESS_WORKING.txt": 2665,
+    "RU_BYPASS.txt": 879,
+    "VLESS_ONLY.txt": 1710,
     "VMESS_ONLY.txt": 888,
     "TROJAN_ONLY.txt": 12,
     "HYSTERIA_ONLY.txt": 29,
@@ -54,10 +54,10 @@
     "TOP50_RELIABLE.txt": 50,
     "MOB_WL.txt": 215,
     "WIFI_BL.txt": 1108,
-    "MOB_WL_2.txt": 862,
+    "MOB_WL_2.txt": 855,
     "MIXED.txt": 1319,
     "MIXED2.txt": 500,
-    "NL.txt": 32
+    "NL.txt": 33
   },
   "raw_base": "https://raw.githubusercontent.com/vit352018/Claude-VPN-Parcer/main/output"
 }
