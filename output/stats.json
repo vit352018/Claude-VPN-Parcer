@@ -1,51 +1,51 @@
 {
-  "updated_utc": "2026-12-04T13:01:55.784522+00:00",
-  "updated_msk": "2026-12-04T16:01:55.593732+03:00",
-  "total_working": 2649,
-  "tls_confirmed": 1695,
+  "updated_utc": "2026-12-04T14:01:50.594148+00:00",
+  "updated_msk": "2026-12-04T17:01:50.369039+03:00",
+  "total_working": 2668,
+  "tls_confirmed": 1774,
   "by_protocol": {
-    "vless": 1629,
+    "vless": 1648,
     "vmess": 963,
     "trojan": 34,
     "hysteria": 22,
     "ss": 1,
     "other": 0,
-    "ru_bypass": 555,
+    "ru_bypass": 560,
     "mob_wl": 216,
     "wifi_bl": 1144,
-    "mob_wl_2": 659,
+    "mob_wl_2": 675,
     "mixed": 1351,
     "mixed2": 500,
-    "nl": 32
+    "nl": 35
   },
   "latency": {
     "min_ms": 1,
-    "avg_ms": 173,
-    "max_ms": 3840,
-    "p50_ms": 106,
-    "p90_ms": 255
+    "avg_ms": 204,
+    "max_ms": 3310,
+    "p50_ms": 120,
+    "p90_ms": 285
   },
   "top_countries": {
     "Unknown": 938,
-    "United States": 687,
-    "Russia": 272,
+    "United States": 690,
+    "Russia": 280,
     "Canada": 197,
-    "Singapore": 106,
-    "Germany": 68,
+    "Singapore": 102,
+    "Germany": 66,
+    "The Netherlands": 35,
     "Sweden": 35,
     "India": 35,
     "Belarus": 33,
-    "The Netherlands": 32,
-    "Switzerland": 31,
     "Spain": 30,
     "France": 29,
-    "United Kingdom": 22,
-    "Hong Kong": 18
+    "Switzerland": 29,
+    "United Arab Emirates": 24,
+    "United Kingdom": 23
   },
   "files": {
-    "VLESS_WORKING.txt": 2649,
-    "RU_BYPASS.txt": 555,
-    "VLESS_ONLY.txt": 1629,
+    "VLESS_WORKING.txt": 2668,
+    "RU_BYPASS.txt": 560,
+    "VLESS_ONLY.txt": 1648,
     "VMESS_ONLY.txt": 963,
     "TROJAN_ONLY.txt": 34,
     "HYSTERIA_ONLY.txt": 22,
@@ -54,10 +54,10 @@
     "TOP50_RELIABLE.txt": 50,
     "MOB_WL.txt": 216,
     "WIFI_BL.txt": 1144,
-    "MOB_WL_2.txt": 659,
+    "MOB_WL_2.txt": 675,
     "MIXED.txt": 1351,
     "MIXED2.txt": 500,
-    "NL.txt": 32
+    "NL.txt": 35
   },
   "raw_base": "https://raw.githubusercontent.com/vit352018/Claude-VPN-Parcer/main/output"
 }
