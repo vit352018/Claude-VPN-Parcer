@@ -1,51 +1,51 @@
 {
-  "updated_utc": "2026-12-06T21:01:48.211158+00:00",
-  "updated_msk": "2026-12-07T00:01:48.080778+03:00",
-  "total_working": 2092,
-  "tls_confirmed": 1208,
+  "updated_utc": "2026-12-06T22:01:51.656021+00:00",
+  "updated_msk": "2026-12-07T01:01:51.521053+03:00",
+  "total_working": 2094,
+  "tls_confirmed": 1214,
   "by_protocol": {
-    "vless": 1081,
+    "vless": 1083,
     "vmess": 938,
     "trojan": 26,
     "hysteria": 46,
     "ss": 1,
     "other": 0,
-    "ru_bypass": 479,
+    "ru_bypass": 484,
     "mob_wl": 188,
     "wifi_bl": 1170,
-    "mob_wl_2": 728,
+    "mob_wl_2": 727,
     "mixed": 1353,
     "mixed2": 500,
-    "nl": 19
+    "nl": 21
   },
   "latency": {
-    "min_ms": 3,
-    "avg_ms": 159,
-    "max_ms": 3243,
-    "p50_ms": 137,
-    "p90_ms": 238
+    "min_ms": 5,
+    "avg_ms": 162,
+    "max_ms": 3163,
+    "p50_ms": 144,
+    "p90_ms": 266
   },
   "top_countries": {
     "Unknown": 930,
     "United States": 431,
-    "Russia": 190,
-    "Germany": 65,
-    "Singapore": 65,
+    "Russia": 182,
+    "Singapore": 71,
+    "Germany": 67,
     "Sweden": 39,
     "Canada": 37,
     "India": 37,
     "Belarus": 33,
-    "Switzerland": 31,
-    "France": 30,
+    "Switzerland": 32,
+    "France": 28,
     "Hong Kong": 28,
     "United Kingdom": 24,
-    "United Arab Emirates": 21,
-    "Poland": 20
+    "The Netherlands": 21,
+    "United Arab Emirates": 21
   },
   "files": {
-    "VLESS_WORKING.txt": 2092,
-    "RU_BYPASS.txt": 479,
-    "VLESS_ONLY.txt": 1081,
+    "VLESS_WORKING.txt": 2094,
+    "RU_BYPASS.txt": 484,
+    "VLESS_ONLY.txt": 1083,
     "VMESS_ONLY.txt": 938,
     "TROJAN_ONLY.txt": 26,
     "HYSTERIA_ONLY.txt": 46,
@@ -54,10 +54,10 @@
     "TOP50_RELIABLE.txt": 50,
     "MOB_WL.txt": 188,
     "WIFI_BL.txt": 1170,
-    "MOB_WL_2.txt": 728,
+    "MOB_WL_2.txt": 727,
     "MIXED.txt": 1353,
     "MIXED2.txt": 500,
-    "NL.txt": 19
+    "NL.txt": 21
   },
   "raw_base": "https://raw.githubusercontent.com/vit352018/Claude-VPN-Parcer/main/output"
 }
