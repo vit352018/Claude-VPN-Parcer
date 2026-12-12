@@ -1,53 +1,53 @@
 {
-  "updated_utc": "2026-12-11T23:01:30.835889+00:00",
-  "updated_msk": "2026-12-12T02:01:30.569350+03:00",
-  "total_working": 546,
-  "tls_confirmed": 492,
+  "updated_utc": "2026-12-12T00:01:28.764504+00:00",
+  "updated_msk": "2026-12-12T03:01:28.707705+03:00",
+  "total_working": 560,
+  "tls_confirmed": 523,
   "by_protocol": {
-    "vless": 404,
+    "vless": 417,
     "vmess": 141,
     "trojan": 0,
-    "hysteria": 1,
+    "hysteria": 2,
     "ss": 0,
     "other": 0,
-    "ru_bypass": 112,
+    "ru_bypass": 106,
     "mob_wl": 39,
     "wifi_bl": 259,
     "mob_wl_2": 109,
     "mixed": 298,
-    "mixed2": 355,
+    "mixed2": 368,
     "nl": 0
   },
   "latency": {
-    "min_ms": 5,
-    "avg_ms": 1019,
-    "max_ms": 3979,
-    "p50_ms": 442,
-    "p90_ms": 2904
+    "min_ms": 1,
+    "avg_ms": 745,
+    "max_ms": 2627,
+    "p50_ms": 567,
+    "p90_ms": 1849
   },
   "top_countries": {
-    "United States": 267,
+    "United States": 286,
     "Unknown": 136,
-    "Israel": 75,
-    "Russia": 37,
+    "Israel": 68,
+    "Russia": 38,
     "Canada": 23,
     "Turkey": 6,
-    "Iran": 1,
-    "Estonia": 1
+    "Estonia": 2,
+    "Iran": 1
   },
   "files": {
-    "VLESS_WORKING.txt": 546,
-    "RU_BYPASS.txt": 112,
-    "VLESS_ONLY.txt": 404,
+    "VLESS_WORKING.txt": 560,
+    "RU_BYPASS.txt": 106,
+    "VLESS_ONLY.txt": 417,
     "VMESS_ONLY.txt": 141,
-    "HYSTERIA_ONLY.txt": 1,
+    "HYSTERIA_ONLY.txt": 2,
     "TOP50.txt": 50,
     "TOP50_RELIABLE.txt": 50,
     "MOB_WL.txt": 39,
     "WIFI_BL.txt": 259,
     "MOB_WL_2.txt": 109,
     "MIXED.txt": 298,
-    "MIXED2.txt": 355
+    "MIXED2.txt": 368
   },
   "raw_base": "https://raw.githubusercontent.com/vit352018/Claude-VPN-Parcer/main/output"
 }
