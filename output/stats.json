@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-18T09:01:30.603843+00:00",
-  "updated_msk": "2026-12-18T12:01:30.514100+03:00",
+  "updated_utc": "2026-12-18T10:01:25.404614+00:00",
+  "updated_msk": "2026-12-18T13:01:25.316575+03:00",
   "total_working": 890,
-  "tls_confirmed": 840,
+  "tls_confirmed": 819,
   "by_protocol": {
     "vless": 728,
     "vmess": 150,
@@ -13,17 +13,17 @@
     "ru_bypass": 73,
     "mob_wl": 51,
     "wifi_bl": 248,
-    "mob_wl_2": 417,
+    "mob_wl_2": 475,
     "mixed": 299,
     "mixed2": 500,
     "nl": 2
   },
   "latency": {
-    "min_ms": 3,
-    "avg_ms": 606,
-    "max_ms": 3561,
-    "p50_ms": 264,
-    "p90_ms": 2067
+    "min_ms": 8,
+    "avg_ms": 484,
+    "max_ms": 2059,
+    "p50_ms": 312,
+    "p90_ms": 1351
   },
   "top_countries": {
     "United States": 529,
@@ -51,7 +51,7 @@
     "TOP50_RELIABLE.txt": 50,
     "MOB_WL.txt": 51,
     "WIFI_BL.txt": 248,
-    "MOB_WL_2.txt": 417,
+    "MOB_WL_2.txt": 475,
     "MIXED.txt": 299,
     "MIXED2.txt": 500,
     "NL.txt": 2
