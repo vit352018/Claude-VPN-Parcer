@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-20T20:01:43.674237+00:00",
-  "updated_msk": "2026-12-20T23:01:43.624595+03:00",
+  "updated_utc": "2026-12-20T21:01:30.567254+00:00",
+  "updated_msk": "2026-12-21T00:01:30.505182+03:00",
   "total_working": 910,
-  "tls_confirmed": 859,
+  "tls_confirmed": 825,
   "by_protocol": {
     "vless": 409,
     "vmess": 487,
@@ -13,17 +13,17 @@
     "ru_bypass": 69,
     "mob_wl": 79,
     "wifi_bl": 507,
-    "mob_wl_2": 747,
+    "mob_wl_2": 752,
     "mixed": 586,
     "mixed2": 500,
     "nl": 2
   },
   "latency": {
     "min_ms": 6,
-    "avg_ms": 326,
-    "max_ms": 1927,
-    "p50_ms": 144,
-    "p90_ms": 1250
+    "avg_ms": 587,
+    "max_ms": 3889,
+    "p50_ms": 202,
+    "p90_ms": 1862
   },
   "top_countries": {
     "Unknown": 483,
@@ -35,8 +35,8 @@
     "Switzerland": 5,
     "Hong Kong": 4,
     "The Netherlands": 2,
-    "Singapore": 1,
-    "Taiwan": 1
+    "Taiwan": 1,
+    "Singapore": 1
   },
   "files": {
     "VLESS_WORKING.txt": 910,
@@ -49,7 +49,7 @@
     "TOP50_RELIABLE.txt": 50,
     "MOB_WL.txt": 79,
     "WIFI_BL.txt": 507,
-    "MOB_WL_2.txt": 747,
+    "MOB_WL_2.txt": 752,
     "MIXED.txt": 586,
     "MIXED2.txt": 500,
     "NL.txt": 2
