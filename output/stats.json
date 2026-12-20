@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-20T06:02:45.566982+00:00",
-  "updated_msk": "2026-12-20T09:02:45.336254+03:00",
-  "total_working": 4348,
-  "tls_confirmed": 4018,
+  "updated_utc": "2026-12-20T07:02:32.879268+00:00",
+  "updated_msk": "2026-12-20T10:02:32.651397+03:00",
+  "total_working": 4347,
+  "tls_confirmed": 3899,
   "by_protocol": {
-    "vless": 3649,
+    "vless": 3648,
     "vmess": 533,
     "trojan": 164,
     "hysteria": 2,
@@ -13,21 +13,21 @@
     "ru_bypass": 73,
     "mob_wl": 96,
     "wifi_bl": 837,
-    "mob_wl_2": 545,
+    "mob_wl_2": 536,
     "mixed": 933,
     "mixed2": 500,
     "nl": 36
   },
   "latency": {
-    "min_ms": 5,
-    "avg_ms": 286,
-    "max_ms": 1946,
-    "p50_ms": 251,
-    "p90_ms": 387
+    "min_ms": 6,
+    "avg_ms": 259,
+    "max_ms": 1848,
+    "p50_ms": 224,
+    "p90_ms": 364
   },
   "top_countries": {
-    "United States": 2977,
-    "Canada": 515,
+    "United States": 2983,
+    "Canada": 514,
     "Unknown": 416,
     "Russia": 96,
     "Hong Kong": 51,
@@ -43,9 +43,9 @@
     "Latvia": 9
   },
   "files": {
-    "VLESS_WORKING.txt": 4348,
+    "VLESS_WORKING.txt": 4347,
     "RU_BYPASS.txt": 73,
-    "VLESS_ONLY.txt": 3649,
+    "VLESS_ONLY.txt": 3648,
     "VMESS_ONLY.txt": 533,
     "TROJAN_ONLY.txt": 164,
     "HYSTERIA_ONLY.txt": 2,
@@ -53,7 +53,7 @@
     "TOP50_RELIABLE.txt": 50,
     "MOB_WL.txt": 96,
     "WIFI_BL.txt": 837,
-    "MOB_WL_2.txt": 545,
+    "MOB_WL_2.txt": 536,
     "MIXED.txt": 933,
     "MIXED2.txt": 500,
     "NL.txt": 36
