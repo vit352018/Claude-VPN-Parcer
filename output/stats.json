@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-22T08:01:32.770900+00:00",
-  "updated_msk": "2026-12-22T11:01:32.675295+03:00",
+  "updated_utc": "2026-12-22T09:01:40.260030+00:00",
+  "updated_msk": "2026-12-22T12:01:40.176844+03:00",
   "total_working": 1409,
-  "tls_confirmed": 1262,
+  "tls_confirmed": 1308,
   "by_protocol": {
     "vless": 618,
     "vmess": 783,
@@ -13,26 +13,26 @@
     "ru_bypass": 72,
     "mob_wl": 45,
     "wifi_bl": 808,
-    "mob_wl_2": 689,
+    "mob_wl_2": 668,
     "mixed": 853,
     "mixed2": 500,
     "nl": 0
   },
   "latency": {
-    "min_ms": 8,
-    "avg_ms": 430,
-    "max_ms": 2628,
-    "p50_ms": 223,
-    "p90_ms": 1101
+    "min_ms": 6,
+    "avg_ms": 452,
+    "max_ms": 3605,
+    "p50_ms": 195,
+    "p90_ms": 1118
   },
   "top_countries": {
     "Unknown": 764,
     "United States": 476,
     "Canada": 65,
-    "Sweden": 43,
+    "Sweden": 58,
     "Russia": 35,
-    "Italy": 16,
     "Hong Kong": 5,
+    "Italy": 1,
     "China": 1,
     "Poland": 1,
     "Estonia": 1,
@@ -49,7 +49,7 @@
     "TOP50_RELIABLE.txt": 50,
     "MOB_WL.txt": 45,
     "WIFI_BL.txt": 808,
-    "MOB_WL_2.txt": 689,
+    "MOB_WL_2.txt": 668,
     "MIXED.txt": 853,
     "MIXED2.txt": 500
   },
