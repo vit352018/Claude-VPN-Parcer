@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-22T04:01:30.126867+00:00",
-  "updated_msk": "2026-12-22T07:01:30.033571+03:00",
-  "total_working": 1444,
-  "tls_confirmed": 1326,
+  "updated_utc": "2026-12-22T05:01:33.158764+00:00",
+  "updated_msk": "2026-12-22T08:01:33.046507+03:00",
+  "total_working": 1443,
+  "tls_confirmed": 1320,
   "by_protocol": {
-    "vless": 651,
+    "vless": 650,
     "vmess": 785,
     "trojan": 8,
     "hysteria": 0,
@@ -13,21 +13,21 @@
     "ru_bypass": 98,
     "mob_wl": 78,
     "wifi_bl": 808,
-    "mob_wl_2": 676,
+    "mob_wl_2": 697,
     "mixed": 886,
     "mixed2": 500,
     "nl": 0
   },
   "latency": {
-    "min_ms": 8,
-    "avg_ms": 371,
-    "max_ms": 3308,
-    "p50_ms": 246,
-    "p90_ms": 766
+    "min_ms": 10,
+    "avg_ms": 425,
+    "max_ms": 2466,
+    "p50_ms": 257,
+    "p90_ms": 886
   },
   "top_countries": {
     "Unknown": 766,
-    "United States": 477,
+    "United States": 476,
     "Russia": 67,
     "Canada": 65,
     "Sweden": 43,
@@ -36,20 +36,20 @@
     "China": 1,
     "Poland": 1,
     "Estonia": 1,
-    "Iran": 1,
-    "Germany": 1
+    "Germany": 1,
+    "Iran": 1
   },
   "files": {
-    "VLESS_WORKING.txt": 1444,
+    "VLESS_WORKING.txt": 1443,
     "RU_BYPASS.txt": 98,
-    "VLESS_ONLY.txt": 651,
+    "VLESS_ONLY.txt": 650,
     "VMESS_ONLY.txt": 785,
     "TROJAN_ONLY.txt": 8,
     "TOP50.txt": 50,
     "TOP50_RELIABLE.txt": 50,
     "MOB_WL.txt": 78,
     "WIFI_BL.txt": 808,
-    "MOB_WL_2.txt": 676,
+    "MOB_WL_2.txt": 697,
     "MIXED.txt": 886,
     "MIXED2.txt": 500
   },
