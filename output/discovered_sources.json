@@ -175,6 +175,13 @@
     "configs_found": 1580
   },
   {
+    "name": "chenzhihan1751-cyber/node-sub-zixf (auto)",
+    "url": "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/v2ray.txt",
+    "type": "raw",
+    "stars": 11,
+    "configs_found": 1490
+  },
+  {
     "name": "F0rc3Run/F0rc3Run (auto)",
     "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/vless.txt",
     "type": "raw",
@@ -200,13 +207,6 @@
     "url": "https://raw.githubusercontent.com/rtwo2/FastNodes/main/sub/protocols/vless_part10.txt",
     "type": "raw",
     "stars": 65,
-    "configs_found": 1000
-  },
-  {
-    "name": "nukcrow/black-crow (auto)",
-    "url": "https://raw.githubusercontent.com/nukcrow/black-crow/main/sub/general/sub1.txt",
-    "type": "raw",
-    "stars": 8,
     "configs_found": 1000
   }
 ]
