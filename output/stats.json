@@ -1,48 +1,37 @@
 {
-  "updated_utc": "2026-12-27T13:01:52.312342+00:00",
-  "updated_msk": "2026-12-27T16:01:52.246825+03:00",
-  "total_working": 545,
-  "tls_confirmed": 500,
+  "updated_utc": "2026-12-27T14:02:19.147885+00:00",
+  "updated_msk": "2026-12-27T17:02:19.108881+03:00",
+  "total_working": 541,
+  "tls_confirmed": 513,
   "by_protocol": {
-    "vless": 428,
+    "vless": 424,
     "vmess": 115,
     "trojan": 1,
     "hysteria": 1,
     "ss": 0,
     "other": 0,
-    "ru_bypass": 59,
+    "ru_bypass": 55,
     "mob_wl": 50,
     "wifi_bl": 245,
-    "mob_wl_2": 779,
+    "mob_wl_2": 765,
     "mixed": 295,
     "mixed2": 500,
-    "nl": 8
+    "nl": 0
   },
   "latency": {
-    "min_ms": 26,
-    "avg_ms": 333,
-    "max_ms": 1345,
-    "p50_ms": 239,
-    "p90_ms": 655
+    "min_ms": 13,
+    "avg_ms": 254,
+    "max_ms": 2304,
+    "p50_ms": 170,
+    "p90_ms": 525
   },
   "top_countries": {
-    "United States": 310,
-    "Unknown": 89,
-    "Canada": 54,
-    "Russia": 49,
-    "Italy": 14,
-    "South Korea": 10,
-    "The Netherlands": 8,
-    "Germany": 4,
-    "Israel": 3,
-    "Singapore": 2,
-    "Türkiye": 1,
-    "Taiwan": 1
+    "Unknown": 541
   },
   "files": {
-    "VLESS_WORKING.txt": 545,
-    "RU_BYPASS.txt": 59,
-    "VLESS_ONLY.txt": 428,
+    "VLESS_WORKING.txt": 541,
+    "RU_BYPASS.txt": 55,
+    "VLESS_ONLY.txt": 424,
     "VMESS_ONLY.txt": 115,
     "TROJAN_ONLY.txt": 1,
     "HYSTERIA_ONLY.txt": 1,
@@ -50,10 +39,9 @@
     "TOP50_RELIABLE.txt": 50,
     "MOB_WL.txt": 50,
     "WIFI_BL.txt": 245,
-    "MOB_WL_2.txt": 779,
+    "MOB_WL_2.txt": 765,
     "MIXED.txt": 295,
-    "MIXED2.txt": 500,
-    "NL.txt": 8
+    "MIXED2.txt": 500
   },
   "raw_base": "https://raw.githubusercontent.com/vit352018/Claude-VPN-Parcer/main/output"
 }
