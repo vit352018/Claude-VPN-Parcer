@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-28T04:02:34.326942+00:00",
-  "updated_msk": "2026-12-28T07:02:34.044053+03:00",
+  "updated_utc": "2026-12-28T05:02:37.105299+00:00",
+  "updated_msk": "2026-12-28T08:02:36.770498+03:00",
   "total_working": 4347,
-  "tls_confirmed": 4099,
+  "tls_confirmed": 4125,
   "by_protocol": {
     "vless": 3948,
     "vmess": 237,
@@ -13,34 +13,34 @@
     "ru_bypass": 119,
     "mob_wl": 108,
     "wifi_bl": 548,
-    "mob_wl_2": 711,
+    "mob_wl_2": 695,
     "mixed": 656,
     "mixed2": 500,
     "nl": 32
   },
   "latency": {
-    "min_ms": 22,
-    "avg_ms": 277,
-    "max_ms": 1479,
-    "p50_ms": 274,
-    "p90_ms": 398
+    "min_ms": 28,
+    "avg_ms": 355,
+    "max_ms": 1542,
+    "p50_ms": 346,
+    "p90_ms": 473
   },
   "top_countries": {
-    "United States": 3216,
-    "Canada": 578,
+    "United States": 3210,
+    "Canada": 584,
     "Unknown": 121,
     "Russia": 107,
     "Ukraine": 33,
     "The Netherlands": 31,
     "Hong Kong": 30,
+    "South Korea": 24,
     "Germany": 21,
-    "South Korea": 19,
     "France": 18,
     "Costa Rica": 16,
     "Latvia": 15,
-    "Japan": 11,
     "Italy": 9,
-    "Switzerland": 9
+    "Switzerland": 9,
+    "Sweden": 9
   },
   "files": {
     "VLESS_WORKING.txt": 4347,
@@ -52,7 +52,7 @@
     "TOP50_RELIABLE.txt": 50,
     "MOB_WL.txt": 108,
     "WIFI_BL.txt": 548,
-    "MOB_WL_2.txt": 711,
+    "MOB_WL_2.txt": 695,
     "MIXED.txt": 656,
     "MIXED2.txt": 500,
     "NL.txt": 32
