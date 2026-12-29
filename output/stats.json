@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-29T07:01:31.153216+00:00",
-  "updated_msk": "2026-12-29T10:01:31.086204+03:00",
-  "total_working": 1328,
-  "tls_confirmed": 1177,
+  "updated_utc": "2026-12-29T08:01:40.555912+00:00",
+  "updated_msk": "2026-12-29T11:01:40.464520+03:00",
+  "total_working": 1330,
+  "tls_confirmed": 1203,
   "by_protocol": {
-    "vless": 1134,
+    "vless": 1136,
     "vmess": 169,
     "trojan": 24,
     "hysteria": 1,
@@ -13,17 +13,17 @@
     "ru_bypass": 33,
     "mob_wl": 59,
     "wifi_bl": 321,
-    "mob_wl_2": 811,
+    "mob_wl_2": 814,
     "mixed": 374,
     "mixed2": 500,
     "nl": 0
   },
   "latency": {
     "min_ms": 11,
-    "avg_ms": 239,
-    "max_ms": 1457,
-    "p50_ms": 150,
-    "p90_ms": 544
+    "avg_ms": 277,
+    "max_ms": 2957,
+    "p50_ms": 213,
+    "p90_ms": 533
   },
   "top_countries": {
     "United States": 737,
@@ -35,17 +35,17 @@
     "Costa Rica": 15,
     "South Korea": 11,
     "Germany": 8,
-    "Malta": 6,
     "Kazakhstan": 6,
+    "Malta": 6,
     "Poland": 4,
     "Japan": 4,
     "Israel": 3,
     "India": 2
   },
   "files": {
-    "VLESS_WORKING.txt": 1328,
+    "VLESS_WORKING.txt": 1330,
     "RU_BYPASS.txt": 33,
-    "VLESS_ONLY.txt": 1134,
+    "VLESS_ONLY.txt": 1136,
     "VMESS_ONLY.txt": 169,
     "TROJAN_ONLY.txt": 24,
     "HYSTERIA_ONLY.txt": 1,
@@ -53,7 +53,7 @@
     "TOP50_RELIABLE.txt": 50,
     "MOB_WL.txt": 59,
     "WIFI_BL.txt": 321,
-    "MOB_WL_2.txt": 811,
+    "MOB_WL_2.txt": 814,
     "MIXED.txt": 374,
     "MIXED2.txt": 500
   },
